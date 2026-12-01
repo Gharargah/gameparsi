@@ -1,0 +1,36 @@
+{
+  "name": "gameparsi",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "games": "node scripts/generate-games.mjs",
+    "check:games": "node scripts/generate-games.mjs --check",
+    "check:bundle": "node scripts/generate-games.mjs && wrangler deploy --dry-run",
+    "predev": "node scripts/generate-games.mjs",
+    "dev": "wrangler dev",
+    "predeploy": "npm run check:bundle",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "ADMIN_USER": {
+        "description": "نام کاربری برای پنل مدیریت. مثال: admin"
+      },
+      "ADMIN_PASS": {
+        "description": "رمز عبور پنل مدیریت. یک رمز قوی انتخاب کن."
+      },
+      "PLATFORM_NAME": {
+        "description": "اسم پلتفرم شما (مثلاً: GameParsi یا هر چیز دیگه)"
+      },
+      "JWT_SECRET": {
+        "description": "یک رشته تصادفی برای امضای توکن ادمین. با `openssl rand -hex 32` بساز."
+      }
+    }
+  },
+  "dependencies": {
+    "uqr": "^0.1.3"
+  }
+}

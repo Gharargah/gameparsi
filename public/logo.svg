@@ -1,0 +1,120 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1024" height="1024"
+     viewBox="0 0 1024 1024">
+
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#c9cbd0"/>
+      <stop offset="100%" stop-color="#555963"/>
+    </linearGradient>
+
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#777"/>
+      <stop offset="50%" stop-color="#222"/>
+      <stop offset="100%" stop-color="#555"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="90" fill="#050505"/>
+
+  <!-- Rounded border -->
+  <rect x="3" y="3" width="1018" height="1018"
+        rx="90" fill="none"
+        stroke="url(#border)" stroke-width="2"/>
+
+  <!-- Controller shadow -->
+  <path d="M225 330
+    C245 240 340 210 415 255
+    L610 255
+    C685 210 780 240 800 330
+    L875 540
+    C890 625 830 650 785 590
+    L725 510
+    C695 480 665 500 630 525
+    L394 525
+    C359 500 329 480 299 510
+    L239 590
+    C194 650 134 625 149 540Z"
+    fill="#777" opacity=".2" filter="url(#shadow)"/>
+
+  <!-- Game controller -->
+  <path d="M225 330
+    C245 240 340 210 415 255
+    L610 255
+    C685 210 780 240 800 330
+    L875 540
+    C890 625 830 650 785 590
+    L725 510
+    C695 480 665 500 630 525
+    L394 525
+    C359 500 329 480 299 510
+    L239 590
+    C194 650 134 625 149 540Z"
+    fill="#090909" stroke="url(#silver)" stroke-width="9"/>
+
+  <!-- D-pad -->
+  <path d="M375 342 H412 V385 H455 V422 H412 V466 H375 V422 H332 V385 H375Z"
+        fill="url(#silver)" stroke="#fff" stroke-width="3"/>
+
+  <!-- Buttons -->
+  <g fill="url(#silver)" stroke="#eee" stroke-width="2">
+    <circle cx="895" cy="330" r="23" transform="translate(-65 0)"/>
+    <circle cx="950" cy="380" r="23" transform="translate(-65 0)"/>
+    <circle cx="895" cy="430" r="23" transform="translate(-65 0)"/>
+    <circle cx="840" cy="380" r="23" transform="translate(-65 0)"/>
+  </g>
+
+  <!-- G symbol -->
+  <path d="M785 408
+    H580
+    C520 408 480 450 480 510
+    C480 570 520 620 580 620
+    H740
+    L820 505
+    H625
+    L660 545
+    H730
+    C710 570 680 580 640 580
+    H590
+    C550 580 535 555 535 520
+    C535 480 560 460 600 460
+    H785Z"
+    fill="url(#silver)" stroke="#fff" stroke-width="3"/>
+
+  <!-- Brand name -->
+  <text x="512" y="905"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="145"
+        font-weight="900"
+        font-style="italic"
+        letter-spacing="-8"
+        fill="url(#silver)">GameParsi</text>
+
+  <!-- Divider -->
+  <path d="M145 985 H445 M579 985 H879"
+        stroke="url(#silver)" stroke-width="5"/>
+
+  <!-- Pixel alien -->
+  <g fill="#aaa">
+    <rect x="600" y="948" width="10" height="10"/>
+    <rect x="630" y="948" width="10" height="10"/>
+    <rect x="590" y="958" width="60" height="10"/>
+    <rect x="580" y="968" width="80" height="10"/>
+    <rect x="580" y="978" width="10" height="30"/>
+    <rect x="600" y="978" width="10" height="20"/>
+    <rect x="640" y="978" width="10" height="20"/>
+    <rect x="660" y="978" width="10" height="30"/>
+    <rect x="600" y="1008" width="10" height="10"/>
+    <rect x="640" y="1008" width="10" height="10"/>
+  </g>
+
+</svg>

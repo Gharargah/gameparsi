@@ -1,0 +1,17 @@
+name = "gameparsi"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# KV خودکار توسط Deploy Button ساخته میشه
+[[kv_namespaces]]
+binding = "GAMEPARSI_KV"
+id = "410d7222ebab4111b64b57d30ebc5a55"              # Deploy Button این رو خودش پر میکنه
+
+[vars]
+# این‌ها موقع دیپلوی از کاربر پرسیده میشن
+# BASE_URL رو خود Worker از request تشخیص میده، نیاز به تنظیم دستی نیست
+
+[assets]
+directory = "public"
+binding = "ASSETS"
